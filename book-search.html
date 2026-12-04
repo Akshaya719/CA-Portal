@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA Portal - Book Search</title>
+</head>
+<body>
+    <h1>CA Portal</h1>
+    <h2>Search Books</h2>
+
+    <input type="text" id="search"
+           placeholder="Enter book name">
+
+    <button onclick="searchBook()">
+        Search
+    </button>
+
+    <p id="result"></p>
+
+    <script>
+        function searchBook() {
+            const book = document.getElementById("search").value;
+
+            document.getElementById("result").innerText =
+                book ? "Searching for: " + book :
+                "Please enter a book name.";
+        }
+    </script>
+</body>
+</html>
